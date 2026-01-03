@@ -1,3 +1,13 @@
+#alur sistem
+1. Warga Register & Login
+2. Warga Ajukan Surat + Upload Dokumen
+3. Staff Verifikasi Pengajuan
+4. Kepala Desa Approve
+5. Staff Generate & Cetak PDF
+6. Warga Download/Ambil Surat ke kantor
+
+
+
 # Models
 php artisan make:model Kriteria -m
 php artisan make:model Alternatif -m
